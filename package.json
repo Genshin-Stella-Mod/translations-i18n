@@ -1,6 +1,7 @@
 {
   "name": "stella-mod-translations",
   "version": "2.0.0",
+  "private": true,
   "homepage": "https://github.com/Genshin-Stella-Mod/translations-i18n#readme",
   "bugs": {
     "url": "https://github.com/Genshin-Stella-Mod/translations-i18n/issues"
