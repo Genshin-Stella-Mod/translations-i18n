@@ -819,4 +819,11 @@ Stella Mod를 사용하는 중에 문제가 발생했습니다.
 
 지금 전환하시겠습니까?</value>
   </data>
+  <data name="Default_MicrosoftStoreNotice" xml:space="preserve">
+    <value>You are using the Microsoft Store version of Stella Mod Launcher.
+
+The Microsoft Store installs launcher updates. Each update must pass certification, so it may become available in the Store later than it does for the classic version.
+
+The launcher continues to update Stella Mod resources and Stella Mod Plus benefits.</value>
+  </data>
 </root>
