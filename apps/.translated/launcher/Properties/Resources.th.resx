@@ -293,7 +293,7 @@
   <data name="Default_HiThereItLooksLikeWereSeeingEachOtherForTheFirstTime" xml:space="preserve">
     <value>สวัสดี! ดูเหมือนว่านี่จะเป็นครั้งแรกที่เราพบกัน โปรดใช้เวลาสักครู่เพื่อทบทวนกฎและแนวทางปฏิบัติเพื่อหลีกเลี่ยงปัญหาที่อาจเกิดขึ้น เอกสารฉบับเต็มมีอยู่บนเว็บไซต์ทางการของเรา (stella.sefinek.net) การใช้ Stella Mod ถือว่าคุณยอมรับข้อกำหนดที่ระบุไว้ที่นั่น
 
-โปรเจกต์นี้ได้รับการพัฒนาอย่างต่อเนื่องด้วยความช่วยเหลือของผู้สมัครสมาชิก Stella Mod Plus การสนับสนุนของพวกเขาช่วยครอบคลุมค่าใช้จ่ายอินเทอร์เน็ตไฟเบอร์และค่าไฟฟ้า เซิร์ฟเวอร์ API ถูกโฮสต์แบบส่วนตัวในโปแลนด์ และผู้ดูแลระบบท้องถิ่นเป็นเจ้าของฐานข้อมูลเพียงผู้เดียว ความเป็นส่วนตัวของคุณคือสิ่งสำคัญที่สุดของเรา — จะไม่มีการส่งข้อมูลวิเคราะห์หรือข้อมูลฮาร์ดแวร์ใด ๆ โดยไม่ได้รับความยินยอมจากคุณ
+โปรเจกต์นี้ได้รับการพัฒนาอย่างต่อเนื่องด้วยความช่วยเหลือของผู้สมัครสมาชิก Stella Mod Plus การสนับสนุนของพวกเขาช่วยครอบคลุมค่าใช้จ่ายอินเทอร์เน็ตไฟเบอร์และค่าไฟฟ้า เซิร์ฟเวอร์ API ถูกโฮสต์แบบส่วนตัวในโปแลนด์ และผู้ดูแลระบบท้องถิ่นเป็นเจ้าของฐานข้อมูลเพียงผู้เดียว ความเป็นส่วนตัวของคุณคือสิ่งสำคัญที่สุดของเรา จะไม่มีการส่งข้อมูลวิเคราะห์หรือข้อมูลฮาร์ดแวร์ใด ๆ โดยไม่ได้รับความยินยอมจากคุณ
 
 Stella Mod เป็นซอฟต์แวร์ที่ปลอดภัย จึงไม่มีอะไรต้องกังวล เพียงแค่จำไว้ว่าอย่าใช้การโกงในเกม (การกระทำนี้ละเมิดทั้งกฎของ HoYoverse และข้อบังคับของ Stella Mod) หากคุณต้องการความช่วยเหลือ เข้าร่วมเซิร์ฟเวอร์ Discord ของเราหรือติดต่อเราที่ contact@sefinek.net
 
@@ -820,10 +820,10 @@ Stella Mod เป็นซอฟต์แวร์ที่ปลอดภัย
 คุณต้องการสลับตอนนี้หรือไม่?</value>
   </data>
   <data name="Default_MicrosoftStoreNotice" xml:space="preserve">
-    <value>You are using the Microsoft Store version of Stella Mod Launcher.
+    <value>คุณกำลังใช้ Stella Mod Launcher เวอร์ชัน Microsoft Store
 
-The Microsoft Store installs launcher updates. Each update must pass certification, so it may become available in the Store later than it does for the classic version.
+Microsoft Store จะติดตั้งอัปเดตของตัวเปิดเกม อัปเดตแต่ละครั้งต้องผ่านการรับรองก่อน จึงอาจพร้อมให้ดาวน์โหลดใน Store ช้ากว่าเวอร์ชันปกติ
 
-The launcher continues to update Stella Mod resources and Stella Mod Plus benefits.</value>
+ตัวเปิดเกมยังคงอัปเดตทรัพยากรของ Stella Mod และสิทธิประโยชน์ของ Stella Mod Plus</value>
   </data>
 </root>

@@ -820,10 +820,10 @@ Il est recommandé aux abonnés d'utiliser la variante "Support complet des exte
 Souhaitez-vous changer maintenant ?</value>
   </data>
   <data name="Default_MicrosoftStoreNotice" xml:space="preserve">
-    <value>You are using the Microsoft Store version of Stella Mod Launcher.
+    <value>Vous utilisez la version de Stella Mod Launcher disponible sur le Microsoft Store.
 
-The Microsoft Store installs launcher updates. Each update must pass certification, so it may become available in the Store later than it does for the classic version.
+Le Microsoft Store installe les mises à jour du lanceur. Chaque mise à jour doit être certifiée et peut donc arriver plus tard dans le Store que sur la version classique.
 
-The launcher continues to update Stella Mod resources and Stella Mod Plus benefits.</value>
+Le lanceur continue de mettre à jour les ressources de Stella Mod et les avantages de Stella Mod Plus.</value>
   </data>
 </root>

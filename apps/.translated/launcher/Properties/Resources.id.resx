@@ -820,10 +820,10 @@ Pelanggan disarankan untuk menggunakan varian "Dukungan add-on penuh" untuk peng
 Apakah Anda ingin beralih sekarang?</value>
   </data>
   <data name="Default_MicrosoftStoreNotice" xml:space="preserve">
-    <value>You are using the Microsoft Store version of Stella Mod Launcher.
+    <value>Anda menggunakan Stella Mod Launcher versi Microsoft Store.
 
-The Microsoft Store installs launcher updates. Each update must pass certification, so it may become available in the Store later than it does for the classic version.
+Microsoft Store memasang pembaruan launcher. Setiap pembaruan harus lolos sertifikasi, sehingga mungkin tersedia di Microsoft Store setelah pembaruan yang sama tersedia untuk versi klasik.
 
-The launcher continues to update Stella Mod resources and Stella Mod Plus benefits.</value>
+Launcher tetap memperbarui sumber daya Stella Mod dan manfaat Stella Mod Plus.</value>
   </data>
 </root>

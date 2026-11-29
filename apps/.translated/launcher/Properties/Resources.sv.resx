@@ -821,10 +821,10 @@ Prenumeranter rekommenderas att använda varianten "Fullt tilläggsstöd" för b
 Vill du byta nu?</value>
   </data>
   <data name="Default_MicrosoftStoreNotice" xml:space="preserve">
-    <value>You are using the Microsoft Store version of Stella Mod Launcher.
+    <value>Du använder versionen av Stella Mod Launcher från Microsoft Store.
 
-The Microsoft Store installs launcher updates. Each update must pass certification, so it may become available in the Store later than it does for the classic version.
+Microsoft Store installerar uppdateringar för startprogrammet. Varje uppdatering måste godkännas och kan därför bli tillgänglig i butiken senare än för den klassiska versionen.
 
-The launcher continues to update Stella Mod resources and Stella Mod Plus benefits.</value>
+Startprogrammet fortsätter att uppdatera resurserna för Stella Mod och förmånerna i Stella Mod Plus.</value>
   </data>
 </root>

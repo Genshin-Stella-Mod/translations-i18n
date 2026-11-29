@@ -820,10 +820,10 @@ Người đăng ký được khuyến nghị sử dụng biến thể "Hỗ tr�
 Bạn có muốn chuyển đổi ngay bây giờ không?</value>
   </data>
   <data name="Default_MicrosoftStoreNotice" xml:space="preserve">
-    <value>You are using the Microsoft Store version of Stella Mod Launcher.
+    <value>Bạn đang dùng phiên bản Stella Mod Launcher từ Microsoft Store.
 
-The Microsoft Store installs launcher updates. Each update must pass certification, so it may become available in the Store later than it does for the classic version.
+Microsoft Store cài đặt các bản cập nhật cho trình khởi chạy. Mỗi bản cập nhật phải qua kiểm duyệt nên có thể lên cửa hàng muộn hơn so với bản thông thường.
 
-The launcher continues to update Stella Mod resources and Stella Mod Plus benefits.</value>
+Trình khởi chạy vẫn cập nhật tài nguyên Stella Mod và các quyền lợi của Stella Mod Plus.</value>
   </data>
 </root>

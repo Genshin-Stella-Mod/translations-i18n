@@ -820,10 +820,10 @@ En iyi deneyim için abonelerin “Tam eklenti desteği” seçeneğini kullanma
 Şimdi değiştirmek ister misiniz?</value>
   </data>
   <data name="Default_MicrosoftStoreNotice" xml:space="preserve">
-    <value>You are using the Microsoft Store version of Stella Mod Launcher.
+    <value>Stella Mod Launcher’ın Microsoft Store sürümünü kullanıyorsunuz.
 
-The Microsoft Store installs launcher updates. Each update must pass certification, so it may become available in the Store later than it does for the classic version.
+Başlatıcı güncellemelerini Microsoft Store yükler. Her güncellemenin onay sürecinden geçmesi gerektiğinden güncelleme, klasik sürüme göre Mağaza’da daha geç yayımlanabilir.
 
-The launcher continues to update Stella Mod resources and Stella Mod Plus benefits.</value>
+Stella Mod kaynaklarını ve Stella Mod Plus avantajlarını başlatıcı güncellemeye devam eder.</value>
   </data>
 </root>

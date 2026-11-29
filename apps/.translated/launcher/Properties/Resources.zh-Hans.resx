@@ -820,10 +820,10 @@ Stella Mod 是安全的软件，因此无需担心。只需牢记不要在游戏
 是否要立即切换？</value>
   </data>
   <data name="Default_MicrosoftStoreNotice" xml:space="preserve">
-    <value>You are using the Microsoft Store version of Stella Mod Launcher.
+    <value>你正在使用 Microsoft Store 版 Stella Mod Launcher。
 
-The Microsoft Store installs launcher updates. Each update must pass certification, so it may become available in the Store later than it does for the classic version.
+Microsoft Store 负责安装启动器更新。每次更新都必须通过认证，因此商店版收到更新的时间可能比经典版晚。
 
-The launcher continues to update Stella Mod resources and Stella Mod Plus benefits.</value>
+Stella Mod 资源和 Stella Mod Plus 权益仍由启动器更新。</value>
   </data>
 </root>
