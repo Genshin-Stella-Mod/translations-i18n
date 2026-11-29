@@ -293,7 +293,7 @@ If, for any reason, you are unable to update Stella Mod using the Launcher, plea
   <data name="Default_HiThereItLooksLikeWereSeeingEachOtherForTheFirstTime" xml:space="preserve">
     <value>Hi! It looks like we're seeing each other for the first time. Please take a moment to review the rules and guidelines to avoid any potential issues. Full documentation is available on our official website (stella.sefinek.net). By using Stella Mod, you agree to the terms outlined there.
 
-The project is continuously developed thanks to Stella Mod Plus subscribers. Their support helps cover the costs of fiber internet and electricity. The API server is privately hosted in Poland, and the local administrator is the sole owner of the database. Your privacy is our priority — no analytical or hardware data is ever sent without your consent.
+The project is continuously developed thanks to Stella Mod Plus subscribers. Their support helps cover the costs of fiber internet and electricity. The API server is privately hosted in Poland, and the local administrator is the sole owner of the database. Your privacy is our priority. No analytics or hardware data is sent without your consent.
 
 Stella Mod is safe software, so there's nothing to worry about. Just remember not to use cheats in the game (this violates both HoYoverse's rules and Stella Mod's regulations). If you need help, join our Discord server or contact us at contact@sefinek.net.
 
@@ -818,5 +818,12 @@ in accordance with the Stella Mod Privacy Policy and License Agreement.</value>
 Subscribers are recommended to use the "Full add-on support" variant for the best experience.
 
 Would you like to switch now?</value>
+  </data>
+  <data name="Default_MicrosoftStoreNotice" xml:space="preserve">
+    <value>You are using the Microsoft Store version of Stella Mod Launcher.
+
+The Microsoft Store installs launcher updates. Each update must pass certification, so it may become available in the Store later than it does for the classic version.
+
+The launcher continues to update Stella Mod resources and Stella Mod Plus benefits.</value>
   </data>
 </root>

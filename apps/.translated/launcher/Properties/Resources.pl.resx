@@ -293,7 +293,7 @@ Jeśli z jakiegoś powodu nie możesz zaktualizować Stella Mod za pomocą Launc
   <data name="Default_HiThereItLooksLikeWereSeeingEachOtherForTheFirstTime" xml:space="preserve">
     <value>Witaj! Wygląda na to, że widzimy się po raz pierwszy. Poświęć chwilę na zapoznanie się z zasadami i wytycznymi, aby uniknąć ewentualnych problemów. Pełna dokumentacja dostępna jest na naszej oficjalnej stronie (stella.sefinek.net). Korzystając ze Stella Mod, akceptujesz określone tam warunki.
 
-Projekt jest stale rozwijany dzięki subskrybentom Stella Mod Plus. Ich wsparcie pomaga pokrywać koszty światłowodowego internetu oraz energii elektrycznej. Serwer API jest hostowany prywatnie w Polsce, a lokalny administrator jest jedynym właścicielem bazy danych. Twoja prywatność jest dla nas priorytetem — żadne dane analityczne ani sprzętowe nie są wysyłane bez Twojej zgody.
+Projekt jest stale rozwijany dzięki subskrybentom Stella Mod Plus. Ich wsparcie pomaga pokrywać koszty światłowodowego internetu oraz energii elektrycznej. Serwer API jest hostowany prywatnie w Polsce, a lokalny administrator jest jedynym właścicielem bazy danych. Twoja prywatność jest dla nas priorytetem. Żadne dane analityczne ani sprzętowe nie są wysyłane bez Twojej zgody.
 
 Stella Mod to bezpieczne oprogramowanie, więc nie ma powodów do obaw. Pamiętaj jedynie, aby nie używać cheatów w grze (narusza to zarówno zasady HoYoverse, jak i regulamin Stella Mod). Jeśli potrzebujesz pomocy, dołącz do naszego serwera Discord lub skontaktuj się z nami pod adresem contact@sefinek.net.
 
@@ -817,5 +817,12 @@ Wysyłając tę wiadomość, wyrażasz zgodę na ich wykorzystanie wyłącznie w
 Subskrybentom zaleca się korzystanie z wariantu "Full add-on support", aby uzyskać najlepsze doświadczenie.
 
 Czy chcesz teraz się przełączyć?</value>
+  </data>
+  <data name="Default_MicrosoftStoreNotice" xml:space="preserve">
+    <value>Korzystasz z wersji Stella Mod Launcher dostępnej w Microsoft Store.
+
+Aktualizacje launchera instaluje Microsoft Store. Ponieważ każda aktualizacja musi przejść certyfikację, użytkownicy wersji sklepowej mogą otrzymać ją później niż użytkownicy wersji klasycznej.
+
+Launcher nadal aktualizuje zasoby Stella Mod i dodatki dostępne w ramach Stella Mod Plus.</value>
   </data>
 </root>
