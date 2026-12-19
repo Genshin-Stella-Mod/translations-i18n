@@ -1,9 +1,5 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
-## Project Overview
-
 **Stella-Mod-Translations** is the central translation hub for the Stella Mod desktop apps. It used to be wired up to Crowdin; that's gone now - **translations are written and maintained by Claude directly in this repo**, then synced into the target repos.
 
 It covers `apps/` - `.resx` translation files for the Stella Mod desktop apps (WinForms, .NET).
